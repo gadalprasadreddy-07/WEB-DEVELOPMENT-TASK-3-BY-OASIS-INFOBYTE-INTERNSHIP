@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Modern Temperature Converter</title>
+  <link rel="stylesheet" href="style2.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Temperature Converter</h1>
+
+    <label for="tempInput" class="input-label">Enter temperature</label>
+    <input id="tempInput" type="text" placeholder="Enter number" />
+
+    <div class="scale-container">
+      <label class="scale-label">From:</label>
+      <select id="inputScale" aria-label="Select input temperature scale">
+        <option value="celsius">Celsius (°C)</option>
+        <option value="fahrenheit">Fahrenheit (°F)</option>
+        <option value="kelvin">Kelvin (K)</option>
+      </select>
+    </div>
+
+    <div class="scale-container">
+      <label class="scale-label">To:</label>
+      <select id="outputScale" aria-label="Select output temperature scale">
+        <option value="celsius">Celsius (°C)</option>
+        <option value="fahrenheit">Fahrenheit (°F)</option>
+        <option value="kelvin">Kelvin (K)</option>
+      </select>
+    </div>
+
+    <button id="convertBtn">Convert</button>
+
+    <div id="result" aria-live="polite" role="alert"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
